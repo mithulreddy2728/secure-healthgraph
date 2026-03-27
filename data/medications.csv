@@ -1,0 +1,101 @@
+medication_id,name,dosage,frequency
+M000,Metoprolol 0,99mg,Once daily
+M001,Prednisone 1,447mg,As needed
+M002,Insulin 2,393mg,Twice daily
+M003,Metformin 3,246mg,Once daily
+M004,Furosemide 4,416mg,Twice daily
+M005,Metformin 5,16mg,Once daily
+M006,Metoprolol 6,409mg,Twice daily
+M007,Lisinopril 7,111mg,As needed
+M008,Amoxicillin 8,361mg,Once daily
+M009,Albuterol 9,310mg,Three times daily
+M010,Amlodipine 0,426mg,Once daily
+M011,Aspirin 1,43mg,Twice daily
+M012,Amlodipine 2,340mg,As needed
+M013,Furosemide 3,75mg,Once daily
+M014,Amlodipine 4,443mg,Three times daily
+M015,Metformin 5,31mg,As needed
+M016,Aspirin 6,96mg,As needed
+M017,Metoprolol 7,380mg,As needed
+M018,Warfarin 8,25mg,As needed
+M019,Ibuprofen 9,228mg,Twice daily
+M020,Amoxicillin 0,119mg,Twice daily
+M021,Omeprazole 1,153mg,As needed
+M022,Amlodipine 2,86mg,Once daily
+M023,Albuterol 3,327mg,Twice daily
+M024,Ibuprofen 4,161mg,As needed
+M025,Prednisone 5,461mg,As needed
+M026,Aspirin 6,54mg,Three times daily
+M027,Prednisone 7,80mg,As needed
+M028,Simvastatin 8,339mg,Twice daily
+M029,Ibuprofen 9,420mg,Once daily
+M030,Prednisone 0,410mg,Three times daily
+M031,Warfarin 1,288mg,As needed
+M032,Amoxicillin 2,477mg,Three times daily
+M033,Prednisone 3,148mg,Twice daily
+M034,Aspirin 4,173mg,Twice daily
+M035,Aspirin 5,468mg,Three times daily
+M036,Aspirin 6,424mg,As needed
+M037,Insulin 7,193mg,Twice daily
+M038,Lisinopril 8,61mg,Twice daily
+M039,Ibuprofen 9,133mg,Three times daily
+M040,Insulin 0,427mg,Once daily
+M041,Furosemide 1,495mg,Twice daily
+M042,Albuterol 2,443mg,As needed
+M043,Amoxicillin 3,488mg,Twice daily
+M044,Lisinopril 4,131mg,Three times daily
+M045,Furosemide 5,387mg,Three times daily
+M046,Amlodipine 6,312mg,Once daily
+M047,Acetaminophen 7,368mg,Three times daily
+M048,Albuterol 8,298mg,Twice daily
+M049,Albuterol 9,495mg,Twice daily
+M050,Metoprolol 0,424mg,As needed
+M051,Insulin 1,168mg,Twice daily
+M052,Warfarin 2,29mg,Once daily
+M053,Aspirin 3,129mg,Twice daily
+M054,Aspirin 4,279mg,As needed
+M055,Aspirin 5,179mg,Twice daily
+M056,Furosemide 6,76mg,Three times daily
+M057,Acetaminophen 7,100mg,Three times daily
+M058,Aspirin 8,21mg,Twice daily
+M059,Albuterol 9,370mg,Twice daily
+M060,Furosemide 0,66mg,Three times daily
+M061,Metformin 1,201mg,As needed
+M062,Albuterol 2,61mg,Three times daily
+M063,Omeprazole 3,175mg,Twice daily
+M064,Lisinopril 4,384mg,As needed
+M065,Furosemide 5,337mg,As needed
+M066,Ibuprofen 6,172mg,Twice daily
+M067,Acetaminophen 7,297mg,Three times daily
+M068,Simvastatin 8,350mg,Twice daily
+M069,Prednisone 9,167mg,Three times daily
+M070,Lisinopril 0,100mg,Once daily
+M071,Acetaminophen 1,495mg,As needed
+M072,Metoprolol 2,404mg,Once daily
+M073,Lisinopril 3,318mg,Three times daily
+M074,Amlodipine 4,424mg,Twice daily
+M075,Ibuprofen 5,299mg,Once daily
+M076,Amlodipine 6,264mg,Twice daily
+M077,Amoxicillin 7,391mg,Once daily
+M078,Simvastatin 8,187mg,Three times daily
+M079,Lisinopril 9,335mg,Once daily
+M080,Metoprolol 0,372mg,Three times daily
+M081,Warfarin 1,15mg,Three times daily
+M082,Simvastatin 2,137mg,Once daily
+M083,Amoxicillin 3,141mg,Once daily
+M084,Acetaminophen 4,10mg,Once daily
+M085,Prednisone 5,234mg,As needed
+M086,Lisinopril 6,462mg,As needed
+M087,Warfarin 7,461mg,As needed
+M088,Amoxicillin 8,289mg,As needed
+M089,Metformin 9,434mg,As needed
+M090,Furosemide 0,452mg,Twice daily
+M091,Lisinopril 1,241mg,Once daily
+M092,Furosemide 2,443mg,Once daily
+M093,Omeprazole 3,20mg,Three times daily
+M094,Omeprazole 4,497mg,Once daily
+M095,Metformin 5,185mg,Twice daily
+M096,Amlodipine 6,202mg,Twice daily
+M097,Acetaminophen 7,48mg,Once daily
+M098,Amoxicillin 8,314mg,As needed
+M099,Acetaminophen 9,25mg,As needed

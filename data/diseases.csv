@@ -1,0 +1,51 @@
+disease_id,name,severity,category
+D000,Migraine Type 0,2,Metabolic
+D001,Arthritis Type 1,3,Cardiovascular
+D002,Migraine Type 2,1,Respiratory
+D003,Anemia Type 3,1,Cardiovascular
+D004,Hypertension Type 4,2,Cardiovascular
+D005,Obesity Type 0,3,Neurological
+D006,Asthma Type 1,2,Cardiovascular
+D007,Thyroid Disorder Type 2,4,Respiratory
+D008,Liver Disease Type 3,2,Neurological
+D009,Liver Disease Type 4,3,Cardiovascular
+D010,Migraine Type 0,3,Cardiovascular
+D011,Anemia Type 1,1,Respiratory
+D012,Anxiety Type 2,5,Cardiovascular
+D013,COPD Type 3,1,Neurological
+D014,Kidney Disease Type 4,3,Metabolic
+D015,Heart Disease Type 0,5,Neurological
+D016,Hypertension Type 1,3,Respiratory
+D017,Kidney Disease Type 2,5,Metabolic
+D018,Osteoporosis Type 3,2,Neurological
+D019,Pneumonia Type 4,5,Neurological
+D020,Depression Type 0,5,Respiratory
+D021,Asthma Type 1,1,Neurological
+D022,Hypertension Type 2,2,Mental Health
+D023,Pneumonia Type 3,1,Metabolic
+D024,Hypertension Type 4,4,Metabolic
+D025,Cancer Type 0,2,Mental Health
+D026,Anxiety Type 1,4,Neurological
+D027,Diabetes Type 2,2,Metabolic
+D028,Heart Disease Type 3,1,Respiratory
+D029,Anemia Type 4,4,Metabolic
+D030,Parkinson Type 0,1,Mental Health
+D031,Cancer Type 1,5,Respiratory
+D032,COPD Type 2,1,Mental Health
+D033,Migraine Type 3,1,Neurological
+D034,Asthma Type 4,2,Metabolic
+D035,Stroke Type 0,3,Neurological
+D036,Liver Disease Type 1,3,Neurological
+D037,Stroke Type 2,2,Cardiovascular
+D038,Depression Type 3,2,Mental Health
+D039,Cancer Type 4,2,Cardiovascular
+D040,Arthritis Type 0,4,Neurological
+D041,Liver Disease Type 1,4,Cardiovascular
+D042,Thyroid Disorder Type 2,3,Respiratory
+D043,Parkinson Type 3,3,Neurological
+D044,Stroke Type 4,1,Cardiovascular
+D045,Arthritis Type 0,3,Mental Health
+D046,Diabetes Type 1,2,Metabolic
+D047,Asthma Type 2,1,Respiratory
+D048,Pneumonia Type 3,4,Mental Health
+D049,Diabetes Type 4,3,Metabolic
